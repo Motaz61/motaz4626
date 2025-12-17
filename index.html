@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="الثقة - أفضل قطع غيار السيارات بأعلى جودة">
+    <title>الثقة لقطع غيار السيارات</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- إضافة Grid Layout للصفحة -->
+    <div class="page-grid-container">
+   
+    <header class="grid-header">
+        <div class="container">
+            <div class="logo">
+                <div class="logo-icon-wrapper">
+                    <img src="https://img.freepik.com/premium-vector/gear-wrench-icon-motor-vehicle-workshop-logo-vector-concept-design_598213-9983.jpg?w=740" alt="شعار الثقة" class="logo-image">
+                </div>
+                <span class="logo-text">شركة الثقة</span>
+            </div>
+            <nav class="main-nav">
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link active">
+                        <i class="fas fa-home"></i>
+                        <span>الرئيسية</span>
+                    </a></li>
+                    <li><a href="#products" class="nav-link">
+                        <i class="fas fa-boxes"></i>
+                        <span>المنتجات</span>
+                    </a></li>
+                    <li><a href="#brands" class="nav-link">
+                        <i class="fas fa-tags"></i>
+                        <span>الماركات</span>
+                    </a></li>
+                    <li><a href="#contact" class="nav-link">
+                        <i class="fas fa-phone"></i>
+                        <span>اتصل بنا</span>
+                    </a></li>
+                    <li><a href="#login" class="nav-link login-btn-nav">
+                        <i class="fas fa-user"></i>
+                        <span id="user-name-display">تسجيل الدخول</span>
+                    </a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- قسم الهيرو -->
+    <section id="home" class="hero grid-hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="simple-typewriter" id="typewriter-text">أفضل قطع غيار السيارات بجودة عالية</h1>
+                <p class="hero-description">اكتشف مجموعتنا الشاملة من قطع غيار السيارات الأصلية والبديلة بأفضل الأسعار والجودة المضمونة</p>
+                <div class="hero-buttons">
+                    <a href="#products" class="cta-button primary">
+                        <i class="fas fa-car"></i>
+                        تصفح المنتجات
+                    </a>
+                    <a href="#brands" class="cta-button secondary">
+                        <i class="fas fa-tags"></i>
+                        عرض الماركات
+                    </a>
+                </div>
+                
+                <!-- تأثير مؤشر الجودة الجديد -->
+                <div class="quality-indicator">
+                    <div class="indicator-title">جودة قطع الغيار لدينا</div>
+                    <div class="indicator-bar">
+                        <div class="indicator-fill" data-quality="95"></div>
+                    </div>
+                    <div class="indicator-value">95%</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم لماذا تختار شركة الثقة -->
+    <section id="why-us" class="features grid-why-us">
+        <div class="container">
+            <h2 class="section-title">لماذا تختار شركة الثقة</h2>
+            <p class="section-subtitle">نقدم لكم أفضل الخدمات بمعايير عالمية</p>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon">🚗</div>
+                    </div>
+                    <h3>جودة عالية</h3>
+                    <p>قطع غيار أصلية وبديلة معتمدة بجودة عالمية</p>
+                    <div class="feature-extra">
+                        <p>جميع منتجاتنا تخضع لفحوصات الجودة الصارمة</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon">🚚</div>
+                    </div>
+                    <h3>توصيل سريع</h3>
+                    <p>توصيل خلال 24 ساعة لجميع أنحاء المملكة</p>
+                    <div class="feature-extra">
+                        <p>شبكة توصيل تغطي جميع المدن الرئيسية</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon">💰</div>
+                    </div>
+                    <h3>أسعار منافسة</h3>
+                    <p>أفضل الأسعار مع ضمان الجودة والكفالة</p>
+                    <div class="feature-extra">
+                        <p>عروض وتخفيضات مستمرة على جميع المنتجات</p>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <div class="feature-icon">🛡️</div>
+                    </div>
+                    <h3>ضمان الجودة</h3>
+                    <p>جميع القطع مضمونة وتأتي بشهادة ضمان</p>
+                    <div class="feature-extra">
+                        <p>ضمان لمدة سنة على جميع المنتجات</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم المنتجات - التصميم الجديد مع التبويبات -->
+    <section id="products" class="categories grid-products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">منتجاتنا</h2>
+                <p class="section-subtitle">اختر من بين أفضل قطع الغيار المتخصصة</p>
+            </div>
+            
+            <div class="products-tabs">
+                <div class="tabs-header">
+                    <button class="tab-btn active" data-tab="engine">
+                        <span class="tab-text">المحرك والأجزاء الميكانيكية</span>
+                        <div class="tab-indicator"></div>
+                    </button>
+                    <button class="tab-btn" data-tab="brakes">
+                        <span class="tab-text">نظام الفرامل</span>
+                        <div class="tab-indicator"></div>
+                    </button>
+                    <button class="tab-btn" data-tab="battery">
+                        <span class="tab-text">الزيوت محرك</span>
+                        <div class="tab-indicator"></div>
+                    </button>
+                </div>
+                
+                <div class="tab-content active" id="engine-content">
+                    <div class="products-grid">
+                        <div class="product-card">
+                            <div class="product-badge">الأكثر مبيعاً</div>
+                            <div class="product-image">
+                                <img src="https://tse1.mm.bing.net/th/id/OIP.qwSbw9HQtZaSrIFoN5NYeQHaHa?cb=ucfimg2&ucfimg=1&w=996&h=996&rs=1&pid=ImgDetMain&o=7&rm=3" alt="محرك سيارة">
+                            </div>
+                            <h3 class="product-name">محرك سيارة كامل</h3>
+                            <p class="product-description">محرك سيارة كامل بجودة عالية ومن أفضل الماركات العالمية</p>
+                            <div class="product-price">5500 دينار</div>
+                            <a href="#contact" class="product-link">
+                                <i class="fas fa-shopping-cart"></i>
+                                اطلب الآن
+                            </a>
+                        </div>
+                        <div class="product-card">
+                            <div class="product-badge">جديد</div>
+                            <div class="product-image">
+                                <img src="https://tse1.mm.bing.net/th/id/OIP.XA_d0_Va_0Epylatlg9gRwHaHa?cb=ucfimg2&ucfimg=1&w=800&h=800&rs=1&pid=ImgDetMain&o=7&rm=3" alt="أسطوانة محرك">
+                            </div>
+                            <h3 class="product-name">بومبينة اصلية</h3>
+                            <p class="product-description">بومبينة محرك عالية الجودة من أفضل المواد المقاومة للحرارة</p>
+                            <div class="product-price">200 دينار</div>
+                            <a href="#contact" class="product-link">
+                                <i class="fas fa-shopping-cart"></i>
+                                اطلب الآن
+                            </a>
+                        </div>
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="https://cdn1.ozone.ru/s3/multimedia-1/6720860269.jpg" alt="مكابح محرك">
+                            </div>
+                            <h3 class="product-name">شماعي الاصلية</h3>
+                            <p class="product-description">شماعي الأصلية عالية الكفاءة مع ضمان طويل الأمد</p>
+                            <div class="product-price">300 دينار</div>
+                            <a href="#contact" class="product-link">
+                                <i class="fas fa-shopping-cart"></i>
+                                اطلب الآن
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="brakes-content">
+                    <div class="products-grid">
+                        <div class="product-card">
+                            <div class="product-badge">الأكثر طلباً</div>
+                            <div class="product-image">
+                                <img src="https://tse2.mm.bing.net/th/id/OIP.PFFG3Aziw1bflmne4JKtFgHaF0?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="أقراص فرامل">
+                            </div>
+                            <h3 class="product-name">ديسكو باطني</h3>
+                            <p class="product-description">ديسكو باطني عالية الجودة مع مقاومة عالية للتآكل</p>
+                            <div class="product-price">550 دينار</div>
+                            <a href="#contact" class="product-link">
+                                <i class="fas fa-shopping-cart"></i>
+                                اطلب الآن
+                            </a>
+                        </div>
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="https://i.ebayimg.com/images/g/dqEAAOSwGM9h8jy~/s-l640.jpg" alt="أسطوانات فرامل">
+                            </div>
+                            <h3 class="product-name">باطني امامي تويوتا</h3>
+                            <p class="product-description">باطني امامي أصلية مع ضمان سنة</p>
+                            <div class="product-price">120 دينار</div>
+                            <a href="#contact" class="product-link">
+                                <i class="fas fa-shopping-cart"></i>
+                                اطلب الآن
+                            </a>
+                        </div>
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="https://tse3.mm.bing.net/th/id/OIP.roPlsST7aCo7YeBia5i4dwHaFt?cb=ucfimg2&ucfimg=1&w=1298&h=1000&rs=1&pid=ImgDetMain&o=7&rm=3" alt="أنظمة كبح">
+                            </div>
+                            <h3 class="product-name">بومبة فرينو</h3>
+                            <p class="product-description">بومبة فرينو متكاملة لجميع أنواع السيارات</p>
+                            <div class="product-price">450 دينار</div>
+                            <a href="#contact" class="product-link">
+                                <i class="fas fa-shopping-cart"></i>
+                                اطلب الآن
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="battery-content">
+                    <div class="products-grid">
+                        <div class="product-card">
+                            <div class="product-badge">عرض خاص</div>
+                            <div class="product-image">
+                                <img src="https://tse3.mm.bing.net/th/id/OIP.2g-qQwFv3VEk_VobPsgtEAHaHO?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="بطارية سيارة">
+                            </div>
+                            <h3 class="product-name">الزيت قاز برم</h3>
+                            <p class="product-description">الزيت محرك عالية الجودة مع ضمان 5000كيلو</p>
+                            <div class="product-price">110 دينار</div>
+                            <a href="#contact" class="product-link">
+                                <i class="fas fa-shopping-cart"></i>
+                                اطلب الآن
+                            </a>
+                        </div>
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="https://media.zid.store/a0347d27-8d78-4ba4-8b51-0eeb5567f946/06b9d13e-9073-44bd-b0d6-1479a9d924ce.png" alt="أنظمة شحن">
+                            </div>
+                            <h3 class="product-name">الزيت محرك فالفولاين</h3>
+                            <p class="product-description">الزيت محرك عالية الجودة مع ضمان 8000كيلو</p>
+                            <div class="product-price">240 دينار</div>
+                            <a href="#contact" class="product-link">
+                                <i class="fas fa-shopping-cart"></i>
+                                اطلب الآن
+                            </a>
+                        </div>
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="https://media.zid.store/thumbs/a0347d27-8d78-4ba4-8b51-0eeb5567f946/c4793686-820e-4a7d-886d-0fa337f229b5-thumbnail-1000x1000.png" alt="إضاءة LED">
+                            </div>
+                            <h3 class="product-name">زيت ليكوي مولي</h3>
+                            <p class="product-description">الزيت محرك عالية الجودة مع ضمان 10000كيلو</p>
+                            <div class="product-price">260 دينار</div>
+                            <a href="#contact" class="product-link">
+                                <i class="fas fa-shopping-cart"></i>
+                                اطلب الآن
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الماركات -->
+    <section id="brands" class="categories grid-brands">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">الماركات المتوفرة</h2>
+                <p class="section-subtitle">جميع الماركات العالمية بأفضل الأسعار</p>
+            </div>
+            <div class="brands-grid">
+                <div class="brand-card japanese-brands">
+                    <div class="brand-overlay"></div>
+                    <div class="brand-content">
+                        <div class="brand-icon">🇯🇵</div>
+                        <h3>الماركات اليابانية</h3>
+                        <p>تويوتا - نيسان - هوندا</p>
+                    </div>
+                    <div class="brand-hover-content">
+                        <h4>جودة يابانية ممتازة</h4>
+                        <p>قطع غيار أصلية بنفس جودة المصنع</p>
+                    </div>
+                </div>
+                <div class="brand-card german-brands">
+                    <div class="brand-overlay"></div>
+                    <div class="brand-content">
+                        <div class="brand-icon">🇩🇪</div>
+                        <h3>الماركات الألمانية</h3>
+                        <p>مرسيدس - بي إم دبليو - أودي</p>
+                    </div>
+                    <div class="brand-hover-content">
+                        <h4>دقة ألمانية</h4>
+                        <p>قطع غيار مطابقة للمواصفات الأوروبية</p>
+                    </div>
+                </div>
+                <div class="brand-card korean-brands">
+                    <div class="brand-overlay"></div>
+                    <div class="brand-content">
+                        <div class="brand-icon">🇰🇷</div>
+                        <h3>الماركات الكورية</h3>
+                        <p>كيا - هيونداي</p>
+                    </div>
+                    <div class="brand-hover-content">
+                        <h4>تقنية كورية متطورة</h4>
+                        <p>أحدث قطع الغيار بتقنيات متقدمة</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم اتصل بنا -->
+    <section id="contact" class="features grid-contact">
+        <div class="container">
+            <h2 class="section-title">اتصل بنا</h2>
+            <p class="section-subtitle">نحن هنا لخدمتكم على مدار الساعة</p>
+            
+            <div class="contact-grid">
+                <div class="contact-card phone-card">
+                    <div class="contact-overlay"></div>
+                    <div class="contact-content">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>هاتف</h3>
+                        <p>0944626116</p>
+                    </div>
+                    <div class="contact-hover-content">
+                        <h4>اتصل بنا الآن</h4>
+                        <p>متاح من الساعة 8 صباحاً حتى 10 مساءً</p>
+                    </div>
+                </div>
+                <div class="contact-card email-card">
+                    <div class="contact-overlay"></div>
+                    <div class="contact-content">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>بريد إلكتروني</h3>
+                        <p>motaz@example.com</p>
+                    </div>
+                    <div class="contact-hover-content">
+                        <h4>راسلنا عبر البريد</h4>
+                        <p>نرد على جميع الاستفسارات خلال 24 ساعة</p>
+                    </div>
+                </div>
+                <div class="contact-card address-card">
+                    <div class="contact-overlay"></div>
+                    <div class="contact-content">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>عنوان</h3>
+                        <p>جنزوز - كوبري جعافرة</p>
+                    </div>
+                    <div class="contact-hover-content">
+                        <h4>زيارة المعرض</h4>
+                        <p>زوروا معرضنا لمشاهدة المنتجات مباشرة</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم تسجيل الدخول الجديد -->
+    <section id="login" class="categories grid-login">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">تسجيل الدخول</h2>
+                <p class="section-subtitle" id="login-subtitle">قم بتسجيل الدخول للوصول إلى حسابك</p>
+            </div>
+            <div class="login-container">
+                <form class="login-form" id="login-form">
+                    <div class="form-group floating-label">
+                        <input type="text" id="fullname" name="fullname" required placeholder=" ">
+                        <label for="fullname">الاسم الكامل</label>
+                        <div class="form-icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="form-group floating-label">
+                        <input type="email" id="email" name="email" required placeholder=" ">
+                        <label for="email">البريد الإلكتروني</label>
+                        <div class="form-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                    </div>
+                    <div class="form-group floating-label">
+                        <input type="password" id="password" name="password" required placeholder=" ">
+                        <label for="password">كلمة المرور</label>
+                        <div class="form-icon">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                    </div>
+                    <div class="form-options">
+                        <label class="remember-me checkbox-container">
+                            <input type="checkbox" name="remember" id="remember">
+                            <span class="checkmark"></span>
+                            تذكرني
+                        </label>
+                        <a href="#" class="forgot-password">نسيت كلمة المرور؟</a>
+                    </div>
+                    <button type="submit" class="login-btn">
+                        <i class="fas fa-sign-in-alt"></i>
+                        <span id="login-btn-text">تسجيل الدخول</span>
+                    </button>
+                    <div class="register-link">
+                        <p>ليس لديك حساب؟ <a href="#" class="register-now">سجل الآن</a></p>
+                    </div>
+                </form>
+                <div class="local-storage-info">
+                    <div class="storage-controls">
+                        <button id="save-data" class="storage-btn">
+                            <i class="fas fa-save"></i> حفظ البيانات
+                        </button>
+                        <button id="load-data" class="storage-btn">
+                            <i class="fas fa-download"></i> تحميل البيانات
+                        </button>
+                        <button id="clear-data" class="storage-btn">
+                            <i class="fas fa-trash"></i> حذف البيانات
+                        </button>
+                    </div>
+                    <div class="storage-status" id="storage-status">
+                        <i class="fas fa-database"></i>
+                        <span id="status-text">لم يتم حفظ بيانات بعد</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer class="grid-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <div class="logo-icon-wrapper">
+                            <img src="https://img.freepik.com/premium-vector/gear-wrench-icon-motor-vehicle-workshop-logo-vector-concept-design_598213-9983.jpg?w=740" alt="شعار الثقة" class="logo-image">
+                        </div>
+                        الثقة
+                    </div>
+                    <p class="footer-description">
+                        وجهتك الموثوقة لقطع غيار السيارات بأفضل جودة وأسعار منافسة
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home" class="active">
+                            <i class="fas fa-home"></i>
+                            الرئيسية
+                        </a></li>
+                        <li><a href="#products">
+                            <i class="fas fa-boxes"></i>
+                            المنتجات
+                        </a></li>
+                        <li><a href="#brands">
+                            <i class="fas fa-tags"></i>
+                            الماركات
+                        </a></li>
+                        <li><a href="#contact">
+                            <i class="fas fa-phone"></i>
+                            اتصل بنا
+                        </a></li>
+                        <li><a href="#login">
+                            <i class="fas fa-user"></i>
+                            <span id="footer-user-name">تسجيل الدخول</span>
+                        </a></li>
+                    </ul>
+                </div>
+                <!-- قسم جديد يجمع معلومات الاتصال وساعات العمل -->
+                <div class="contact-hours-container">
+                    <div class="contact-section">
+                        <h3>معلومات الاتصال</h3>
+                        <div class="contact-info">
+                            <p><i class="fas fa-map-marker-alt"></i> جنزوز - كوبري جعافرة</p>
+                            <p><i class="fas fa-phone"></i> 0944626116</p>
+                            <p><i class="fas fa-envelope"></i> motaz@example.com</p>
+                        </div>
+                    </div>
+                    <div class="hours-section">
+                        <h3>ساعات العمل</h3>
+                        <div class="working-hours">
+                            <p><i class="fas fa-clock"></i> السبت - الخميس: 8 ص - 10 م</p>
+                            <p><i class="fas fa-clock"></i> الجمعة: 2 م - 10 م</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year">2024</span> شركة الثقة. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    </div> <!-- نهاية .page-grid-container -->
+
+    <!-- إضافة رابط ملف JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
